@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "618488435330",
+    "project_id": "lifecyclev4-44cb9",
+    "storage_bucket": "lifecyclev4-44cb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618488435330:android:41c2c608ed898241959a9b",
+        "android_client_info": {
+          "package_name": "com.gritacademy.maryam.rasouli.malmo.lifecyclev4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyT-2cDGUqcygbBPhijOmoMhcxNg71EhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
